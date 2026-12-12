@@ -1,7 +1,7 @@
 # Hi there, I'm Andi Mardiansa 👋
 
 **Informatics Student @ Universitas Ahmad Dahlan (UAD)**
-**Practicum Assistant for Algoritma Pemrograman (Alpro)**
+**Practicum Assistant for Algoritma Pemrograman (Alpro)**<br>
 **🤖 Robotics Enthusiast — KSTI 2026 · Robot DARWIS**
 
 I'm an informatics student who loves turning logic into working code — from console programs in C++ to web apps with PHP and Laravel. As an Alpro practicum assistant, I help fellow students learn algorithms and programming, and I enjoy building small tools that make learning easier.
