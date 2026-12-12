@@ -2,6 +2,7 @@
 
 **Informatics Student @ Universitas Ahmad Dahlan (UAD)**
 **Practicum Assistant for Algoritma Pemrograman (Alpro)**
+**🤖 Robotics Enthusiast — KSTI 2026 · Robot DARWIS**
 
 I'm an informatics student who loves turning logic into working code — from console programs in C++ to web apps with PHP and Laravel. As an Alpro practicum assistant, I help fellow students learn algorithms and programming, and I enjoy building small tools that make learning easier.
 
@@ -9,7 +10,7 @@ I'm an informatics student who loves turning logic into working code — from co
 
 - 🎓 **Informatics, UAD**
 - 🧑‍🏫 **Practicum Assistant — Algoritma Pemrograman**
-- 💻 Interested in **algorithms, data structures, web development, and databases**
+- 💻 Interested in **algorithms, data structures, web development, databases, and robotics**
 
 ## 🛠️ Tech Stack
 
@@ -25,7 +26,7 @@ I'm an informatics student who loves turning logic into working code — from co
 
 | Project | Description | Tech |
 | ------- | ----------- | ---- |
-| [Aplikasi-PPBD](https://github.com/AndiMardiansa/Aplikasi-PPBD) | Aplikasi PPDB online SMK Negeri 3 Palu — pendaftaran, verifikasi, dashboard admin | Laravel 12 / PHP |
+| [Aplikasi-PPDB](https://github.com/AndiMardiansa/Aplikasi-PPDB) | Aplikasi PPDB online SMK Negeri 3 Palu — pendaftaran, verifikasi, dashboard admin | Laravel 12 / PHP |
 | [twibbon-menarik](https://github.com/AndiMardiansa/twibbon-menarik) | Twibbon Pixel Generator "MENARIK" Season 5 — chroma key green screen di browser, export MP4/WebM | HTML / JavaScript |
 | [kasir-pegawai](https://github.com/AndiMardiansa/kasir-pegawai) | Cashier & employee management system — Alpro project | C++ |
 | [responsi-alpro](https://github.com/AndiMardiansa/responsi-alpro) | Responsi Algoritma Pemrograman | C++ |
